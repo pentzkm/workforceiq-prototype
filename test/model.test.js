@@ -1,5 +1,5 @@
 'use strict';
-const {test}=require('node:test');const assert=require('node:assert/strict');const model=require('../public/model');const {createServer}=require('../server');
+const {test}=require('node:test');const assert=require('node:assert/strict');const model=require('../docs/model');const {createServer}=require('../server');
 test('forecast reconciles shifts and spend',()=>{const p=model.forecast({role:'icu',hourlyRate:65,leadHours:72,shifts:20,internal:6});assert.equal(p.external,14);assert.equal(p.expectedExternalFills+p.remainingRisk,14);assert.equal(p.externalSpendIfFilled,10920);assert.equal(p.fillProbability,80);});
 test('internal coverage is bounded and external prediction omitted when unnecessary',()=>{const p=model.forecast({role:'icu',hourlyRate:65,leadHours:72,shifts:4,internal:6});assert.equal(p.external,0);assert.equal(p.fillProbability,null);assert.equal(p.externalSpendIfFilled,0);});
 test('rejects invalid role, negative rate and fictional credential mismatch',()=>{assert.throws(()=>model.forecast({role:'constructor',hourlyRate:65,leadHours:72}));assert.throws(()=>model.forecast({role:'icu',hourlyRate:-1,leadHours:72}));assert.throws(()=>model.api('credential-status',{professionalRef:'real_person'}));});

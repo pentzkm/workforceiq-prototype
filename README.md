@@ -10,7 +10,7 @@ Requires Node.js 18+ (no third-party packages).
 npm start
 ```
 
-Open http://localhost:3000. The local server provides mock JSON endpoints. Alternatively, open `public/index.html` directly in your browser to use the offline interface and client-side mock APIs. No network services are contacted in offline mode.
+Open http://localhost:3000. The local server provides mock JSON endpoints. Alternatively, open `docs/index.html` directly in your browser to use the offline interface and client-side mock APIs. No network services are contacted in offline mode.
 
 ```sh
 npm test
@@ -26,10 +26,10 @@ npm test
 
 ## Files
 
-- `public/index.html` — views, controls and page structure.
-- `public/styles.css` — responsive interface design.
-- `public/model.js` — shared deterministic demo data, forecasting and revenue logic.
-- `public/app.js` — browser interactions.
+- `docs/index.html` — views, controls and page structure.
+- `docs/styles.css` — responsive interface design.
+- `docs/model.js` — shared deterministic demo data, forecasting and revenue logic.
+- `docs/app.js` — browser interactions.
 - `server.js` — built-in Node HTTP server and local mock endpoints; binds to loopback.
 - `test/model.test.js` — automated unit and HTTP tests.
 
@@ -45,7 +45,7 @@ Other POST endpoints: `/api/v1/market-benchmark`, `/api/v1/workforce-availabilit
 
 ## Sharing and further development
 
-Keep the repository private and invite only intended collaborators. The source contains no proprietary integrations or identifiable employer references. No open-source license is assigned; verify intellectual-property ownership and permissions before distributing, commercializing or introducing employer-related information. GitHub repository access does not automatically host an app. For demonstrations, collaborators can clone/download and run locally. Do not deploy publicly without a deliberate privacy and access review.
+The repository owner has approved public sharing of this fictional proof of concept. Keep any real or proprietary data out of the repository. The source contains no proprietary integrations or identifiable employer references. No open-source license is assigned; verify intellectual-property ownership and permissions before distributing, commercializing or introducing employer-related information. GitHub repository access does not automatically host an app. For demonstrations, collaborators can clone/download and run locally. The static demo is prepared for GitHub Pages using main and the /docs folder. Hosting on Pages runs the same browser-local synthetic API functions; the Node server is not hosted by GitHub Pages.
 
 ## Limits and next steps
 

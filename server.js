@@ -2,8 +2,8 @@
 const http = require('node:http');
 const fs = require('node:fs/promises');
 const path = require('node:path');
-const model = require('./public/model');
-const root = path.join(__dirname, 'public');
+const model = require('./docs/model');
+const root = path.join(__dirname, 'docs');
 const assets = {'/':'index.html','/index.html':'index.html','/styles.css':'styles.css','/app.js':'app.js','/model.js':'model.js'};
 const mime = {'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8'};
 function json(res, status, data) {
