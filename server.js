@@ -30,6 +30,6 @@ function createServer() {
 }
 if (require.main === module) {
   const port = Number(process.env.PORT || 3000);
-  createServer().listen(port,'127.0.0.1',()=>console.log('WorkforceIQ demo: http://localhost:'+port));
+  createServer().listen(port,'127.0.0.1',()=>console.log('CareShift Atlas demo: http://localhost:'+port));
 }
 module.exports = {createServer};

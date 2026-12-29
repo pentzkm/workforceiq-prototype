@@ -1,4 +1,4 @@
-# WorkforceIQ — proof of concept
+# CareShift Atlas — proof of concept
 
 Employer-neutral healthcare workforce intelligence and interoperability prototype. All facilities, rates, staffing activity, professional records, API outputs and estimates are fictional. No real employer data, health records, credentials, or production connections are included.
 

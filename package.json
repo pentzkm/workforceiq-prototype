@@ -1,1 +1,1 @@
-{"name":"workforceiq-demo","version":"0.1.0","private":true,"description":"Synthetic workforce intelligence and interoperability proof of concept","scripts":{"start":"node server.js","test":"node --test"},"engines":{"node":">=18"}}
+{"name":"careshift-atlas-demo","version":"0.1.0","private":true,"description":"Synthetic workforce intelligence and interoperability proof of concept","scripts":{"start":"node server.js","test":"node --test"},"engines":{"node":">=18"}}
